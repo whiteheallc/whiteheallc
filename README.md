@@ -1,16 +1,41 @@
-## Hi there 👋
+# Whiteheallc — Electronics & Technology
 
-<!--
-**whiteheallc/whiteheallc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Us
 
-Here are some ideas to get you started:
+Whiteheallc is an electronics and technology brand focused on modern devices, consumer electronics, smart accessories, and digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our vision is to bring technology and everyday convenience together through innovative and functional electronic product concepts.
+
+## Product Categories
+
+- Smartphones and Mobile Devices
+- Computers and Laptops
+- Tablets
+- Audio and Headphones
+- Smartwatches and Wearables
+- Electronic Accessories
+- Smart Home Devices
+
+## Our Mission
+
+To present modern electronic product options focused on functionality, innovation, connectivity, and customer needs.
+
+## Our Values
+
+- Technology and innovation
+- Quality and attention to detail
+- Professionalism
+- Transparency
+- Customer satisfaction
+
+## Website
+
+https://whiteheallc.github.io
+
+## About This Repository
+
+This repository contains the website project for Whiteheallc, developed to showcase its brand identity and electronic product categories.
+
+---
+
+© 2026 Whiteheallc. All rights reserved.
